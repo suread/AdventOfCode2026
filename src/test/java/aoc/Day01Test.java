@@ -17,7 +17,7 @@ class Day01Test {
 
     @Test
     void part1Example() {
-        assertEquals("TODO", day.part1(example())); // replace with the example answer
+        assertEquals("186276", day.part1(example())); // replace with the example answer
     }
 
     @Test
