@@ -17,11 +17,11 @@ class Day01Test {
 
     @Test
     void part1Example() {
-        assertEquals("186276", day.part1(example())); // replace with the example answer
+        assertEquals("186276", day.part1(example()));
     }
 
     @Test
     void part2Example() {
-        assertEquals("TODO", day.part2(example())); // replace with the example answer
+        assertEquals("193050", day.part2(example()));
     }
 }
