@@ -24,6 +24,10 @@ public final class Input {
         return DIR.resolve(String.format("day%02d-example-%d.txt", day, part));
     }
 
+    public static Path example(int day, int part, int example) {
+        return DIR.resolve(String.format("day%02d-examples/day%02d-part%d-example%d.txt", day, day, part, example));
+    }
+
     public static List<String> lines(Path path) {
         try {
             return Files.readAllLines(path);

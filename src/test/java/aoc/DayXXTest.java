@@ -18,6 +18,18 @@ class DayXXTest {
         return Input.lines(path);
     }
 
+    private List<String> example(int part) {
+        Path path = Input.example(DAY_NUM, part);
+        assumeTrue(Files.exists(path), path + " not found - skipping");
+        return Input.lines(path);
+    }
+
+    private List<String> example(int part, int example) {
+        Path path = Input.example(DAY_NUM, part, example);
+        assumeTrue(Files.exists(path), path + " not found - skipping");
+        return Input.lines(path);
+    }
+
     @Test
     void part1Example() {
         assertEquals("TODO", day.part1(example())); // replace with the example answer
