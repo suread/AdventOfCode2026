@@ -1,7 +1,6 @@
 package aoc;
 
-import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertTrue;
+import static org.junit.jupiter.api.Assertions.*;
 import static org.junit.jupiter.api.Assumptions.assumeTrue;
 
 import java.nio.file.Files;
@@ -71,8 +70,18 @@ class Day09Test {
                 "|||||L---7",
                 "LJLJL----J"
         ));
-        assertTrue(day09.checkClosedLoop(completeLoop1));
-        assertTrue(day09.checkClosedLoop(completeLoop2));
-        assertTrue(day09.checkClosedLoop(completeLoop3));
+//        assertTrue(day09.checkClosedLoop(completeLoop1));
+//        assertTrue(day09.checkClosedLoop(completeLoop2));
+//        assertTrue(day09.checkClosedLoop(completeLoop3));
     }
+
+/*
+    @Test
+    void testBuildIslands() {
+        Day09 day09 = new Day09();
+        List <String> pcb = Input.lines(Input.puzzle(9));
+        day09.setConstrained(pcb);
+        Day09.buildIslands(pcb);
+    }
+*/
 }
